@@ -1,0 +1,6691 @@
+{
+ "cpu": [
+  {
+   "nama": "Intel Core i5-1135G7",
+   "jumlah": 287,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i3-1115G4",
+   "jumlah": 205,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i5-1235U",
+   "jumlah": 159,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3-1005G1",
+   "jumlah": 136,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i5-8250U",
+   "jumlah": 130,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-10210U",
+   "jumlah": 119,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-1035G1",
+   "jumlah": 115,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-8265U",
+   "jumlah": 100,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core Ultra 7 155H",
+   "jumlah": 100,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-12450H",
+   "jumlah": 95,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-10750H",
+   "jumlah": 95,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-1335U",
+   "jumlah": 93,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-1165G7",
+   "jumlah": 92,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-12700H",
+   "jumlah": 87,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3-1215U",
+   "jumlah": 84,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i3-7020U",
+   "jumlah": 81,
+   "level": 1
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 5600H",
+   "jumlah": 73,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i3-10110U",
+   "jumlah": 71,
+   "level": 1
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 5500U",
+   "jumlah": 69,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 1235U",
+   "jumlah": 69,
+   "level": 3
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 5 3500U",
+   "jumlah": 64,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-9750H",
+   "jumlah": 64,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 12450H",
+   "jumlah": 63,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-10300H",
+   "jumlah": 63,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-1355U",
+   "jumlah": 60,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3 1215U",
+   "jumlah": 59,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-9300H",
+   "jumlah": 59,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-11800H",
+   "jumlah": 58,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-12650H",
+   "jumlah": 58,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-8750H",
+   "jumlah": 57,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-12500H",
+   "jumlah": 56,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-7200U",
+   "jumlah": 55,
+   "level": 2
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 5800H",
+   "jumlah": 53,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3-6006U",
+   "jumlah": 53,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i5 1335U",
+   "jumlah": 53,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-11400H",
+   "jumlah": 53,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-10510U",
+   "jumlah": 51,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-1255U",
+   "jumlah": 49,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 5 125H",
+   "jumlah": 49,
+   "level": 3
+  },
+  {
+   "nama": "Apple M3",
+   "jumlah": 48,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-7700HQ",
+   "jumlah": 48,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-13700H",
+   "jumlah": 47,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5 13420H",
+   "jumlah": 46,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 9 185H",
+   "jumlah": 45,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3-8130U",
+   "jumlah": 44,
+   "level": 1
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 7530U",
+   "jumlah": 43,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-8550U",
+   "jumlah": 41,
+   "level": 2
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 4800H",
+   "jumlah": 40,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-1240P",
+   "jumlah": 40,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-13900H",
+   "jumlah": 40,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-13620H",
+   "jumlah": 39,
+   "level": 3
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 4600H",
+   "jumlah": 37,
+   "level": 2
+  },
+  {
+   "nama": "Amd Dual Core Ryzen 3 3250U",
+   "jumlah": 36,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i5-13420H",
+   "jumlah": 36,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-13500H",
+   "jumlah": 36,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-1360P",
+   "jumlah": 36,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3-7100U",
+   "jumlah": 35,
+   "level": 1
+  },
+  {
+   "nama": "Intel Celeron Dual Core N4020",
+   "jumlah": 34,
+   "level": 1
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 5900HX",
+   "jumlah": 33,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3 1115G4",
+   "jumlah": 33,
+   "level": 1
+  },
+  {
+   "nama": "Amd Ryzen 5 5600H",
+   "jumlah": 32,
+   "level": 2
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 5700U",
+   "jumlah": 31,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7 1355U",
+   "jumlah": 31,
+   "level": 3
+  },
+  {
+   "nama": "Apple M4",
+   "jumlah": 30,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core 5 120U",
+   "jumlah": 30,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3-1315U",
+   "jumlah": 30,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-1155G7",
+   "jumlah": 30,
+   "level": 2
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 6800H",
+   "jumlah": 29,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 7730U",
+   "jumlah": 29,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-8300H",
+   "jumlah": 29,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 12650H",
+   "jumlah": 29,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-13700HX",
+   "jumlah": 29,
+   "level": 3
+  },
+  {
+   "nama": "Amd Dual Core Ryzen 3-3250U",
+   "jumlah": 28,
+   "level": 1
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 5625U",
+   "jumlah": 28,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i3 1315U",
+   "jumlah": 28,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-11300H",
+   "jumlah": 28,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-1260P",
+   "jumlah": 28,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-8565U",
+   "jumlah": 28,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core Ultra 7 155U",
+   "jumlah": 28,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-12900H",
+   "jumlah": 27,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-14900HX",
+   "jumlah": 27,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3-8145U",
+   "jumlah": 26,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i5 13500H",
+   "jumlah": 26,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-10870H",
+   "jumlah": 25,
+   "level": 2
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 5900HS",
+   "jumlah": 24,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9 13900H",
+   "jumlah": 24,
+   "level": 3
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 3 7320U",
+   "jumlah": 23,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 5 5500U",
+   "jumlah": 23,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i3-1125G4",
+   "jumlah": 23,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-13650HX",
+   "jumlah": 23,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 155H",
+   "jumlah": 23,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 6800HS",
+   "jumlah": 22,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5 1334U",
+   "jumlah": 22,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 5800HS",
+   "jumlah": 21,
+   "level": 3
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 5 7520U",
+   "jumlah": 21,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 5 7520U",
+   "jumlah": 21,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-1340P",
+   "jumlah": 21,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7 13620H",
+   "jumlah": 21,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7 13700H",
+   "jumlah": 21,
+   "level": 3
+  },
+  {
+   "nama": "Amd Dual Core A6-9225",
+   "jumlah": 20,
+   "level": 1
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 7535HS",
+   "jumlah": 20,
+   "level": 2
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 7940HS",
+   "jumlah": 20,
+   "level": 3
+  },
+  {
+   "nama": "Apple M2",
+   "jumlah": 20,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5 12500H",
+   "jumlah": 20,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5- 8250U",
+   "jumlah": 20,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-1065G7",
+   "jumlah": 20,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-10875H",
+   "jumlah": 20,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 4500U",
+   "jumlah": 19,
+   "level": 2
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 7840HS",
+   "jumlah": 19,
+   "level": 3
+  },
+  {
+   "nama": "Intel Celeron N4020",
+   "jumlah": 19,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i7 1255U",
+   "jumlah": 19,
+   "level": 3
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 5 3550H",
+   "jumlah": 18,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 7 7840HS",
+   "jumlah": 18,
+   "level": 3
+  },
+  {
+   "nama": "Intel Celeron Dual Core N3350",
+   "jumlah": 18,
+   "level": 1
+  },
+  {
+   "nama": "Intel Celeron Dual Core N4000",
+   "jumlah": 18,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core 7 150U",
+   "jumlah": 18,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-11260H",
+   "jumlah": 18,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-6200U",
+   "jumlah": 18,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 1360P",
+   "jumlah": 18,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-11370H",
+   "jumlah": 18,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-7500U",
+   "jumlah": 18,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core Ultra 5 125U",
+   "jumlah": 18,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 7 258V",
+   "jumlah": 18,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-1334U",
+   "jumlah": 17,
+   "level": 3
+  },
+  {
+   "nama": "Amd Dual Core Athlon 3050U",
+   "jumlah": 16,
+   "level": 1
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 6900HX",
+   "jumlah": 16,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 3 7320U",
+   "jumlah": 16,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 5 7530U",
+   "jumlah": 16,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 1340P",
+   "jumlah": 16,
+   "level": 3
+  },
+  {
+   "nama": "Amd Dual Core Ryzen 3 3200U",
+   "jumlah": 15,
+   "level": 1
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 6900HS",
+   "jumlah": 15,
+   "level": 3
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 3 5300U",
+   "jumlah": 15,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 7 5800H",
+   "jumlah": 15,
+   "level": 3
+  },
+  {
+   "nama": "Intel Celeron N4500",
+   "jumlah": 15,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i5 1155G7",
+   "jumlah": 15,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-7300HQ",
+   "jumlah": 15,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-14700HX",
+   "jumlah": 15,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3-5005U",
+   "jumlah": 14,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3-N305",
+   "jumlah": 14,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-11320H",
+   "jumlah": 14,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 13700HX",
+   "jumlah": 14,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-13980HX",
+   "jumlah": 14,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 7435HS",
+   "jumlah": 13,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 8845HS",
+   "jumlah": 13,
+   "level": 3
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 5-7520U",
+   "jumlah": 13,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 7 3750H",
+   "jumlah": 13,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 11260H",
+   "jumlah": 13,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 1135G7",
+   "jumlah": 13,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 11400H",
+   "jumlah": 13,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 5600U",
+   "jumlah": 12,
+   "level": 2
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 4700U",
+   "jumlah": 12,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 4800HS",
+   "jumlah": 12,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 7735HS",
+   "jumlah": 12,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 5 7535HS",
+   "jumlah": 12,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 7 7730U",
+   "jumlah": 12,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 7 7735HS",
+   "jumlah": 12,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3-1305U",
+   "jumlah": 12,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 1240P",
+   "jumlah": 12,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-5200U",
+   "jumlah": 12,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-8210Y",
+   "jumlah": 12,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 13650HX",
+   "jumlah": 12,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-13900HX",
+   "jumlah": 12,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 7 256V",
+   "jumlah": 12,
+   "level": 3
+  },
+  {
+   "nama": "Intel Pentium Quad Core N5000",
+   "jumlah": 12,
+   "level": 2
+  },
+  {
+   "nama": "Amd Dual Core A9-9425",
+   "jumlah": 11,
+   "level": 1
+  },
+  {
+   "nama": "Intel Celeron Dual Core N4500",
+   "jumlah": 11,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3-1220P",
+   "jumlah": 11,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-13450HX",
+   "jumlah": 11,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 125H",
+   "jumlah": 11,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7-5800H",
+   "jumlah": 10,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9-5900HX",
+   "jumlah": 10,
+   "level": 3
+  },
+  {
+   "nama": "Amd Quad-Core Ryzen 5 7520U",
+   "jumlah": 10,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 7 6800H",
+   "jumlah": 10,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5 13450HX",
+   "jumlah": 10,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-1195G7",
+   "jumlah": 10,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i9 13900HX",
+   "jumlah": 10,
+   "level": 3
+  },
+  {
+   "nama": "Intel Pentium Silver N6000",
+   "jumlah": 10,
+   "level": 2
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 5800U",
+   "jumlah": 9,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7-6800H",
+   "jumlah": 9,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 5 Quad Core 2500U",
+   "jumlah": 9,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i3 1305U",
+   "jumlah": 9,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 1165G7",
+   "jumlah": 9,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i9 14900HX",
+   "jumlah": 9,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-10980HK",
+   "jumlah": 9,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-11900H",
+   "jumlah": 9,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 5 226V",
+   "jumlah": 9,
+   "level": 3
+  },
+  {
+   "nama": "Intel Pentium Quad Core N4200",
+   "jumlah": 9,
+   "level": 2
+  },
+  {
+   "nama": "Intel Pentium Quad Core N5030",
+   "jumlah": 9,
+   "level": 2
+  },
+  {
+   "nama": "Amd Dual Core A4-9125",
+   "jumlah": 8,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A9-9420",
+   "jumlah": 8,
+   "level": 1
+  },
+  {
+   "nama": "Apple M1",
+   "jumlah": 8,
+   "level": 3
+  },
+  {
+   "nama": "Apple M3 Pro",
+   "jumlah": 8,
+   "level": 3
+  },
+  {
+   "nama": "Apple M4 Pro",
+   "jumlah": 8,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-7Y54",
+   "jumlah": 8,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i9 13980HX",
+   "jumlah": 8,
+   "level": 3
+  },
+  {
+   "nama": "Intel Pentium Quad Core N3710",
+   "jumlah": 8,
+   "level": 2
+  },
+  {
+   "nama": "Amd Dual Core A6 9220",
+   "jumlah": 7,
+   "level": 1
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5-5500U",
+   "jumlah": 7,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 5-3450U",
+   "jumlah": 7,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 3 3250U",
+   "jumlah": 7,
+   "level": 1
+  },
+  {
+   "nama": "Amd Ryzen 7 5700U",
+   "jumlah": 7,
+   "level": 3
+  },
+  {
+   "nama": "Apple M2 Pro",
+   "jumlah": 7,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3 N305",
+   "jumlah": 7,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3-5010U",
+   "jumlah": 7,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3-6100U",
+   "jumlah": 7,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i5-4200U",
+   "jumlah": 7,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 12700H",
+   "jumlah": 7,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-14650HX",
+   "jumlah": 7,
+   "level": 2
+  },
+  {
+   "nama": "Intel Pentium Quad-Core N3710",
+   "jumlah": 7,
+   "level": 2
+  },
+  {
+   "nama": "Amd Dodeca Core Ryzen 9 HX 370",
+   "jumlah": 6,
+   "level": 3
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5-5600H",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa-Core Ryzen 5 5600H",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa-Core Ryzen 5 7530U",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 8945HS",
+   "jumlah": 6,
+   "level": 3
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 3 7330U",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad-Core A8-7410",
+   "jumlah": 6,
+   "level": 1
+  },
+  {
+   "nama": "Apple M3 Max",
+   "jumlah": 6,
+   "level": 3
+  },
+  {
+   "nama": "Apple M4 Max",
+   "jumlah": 6,
+   "level": 3
+  },
+  {
+   "nama": "Intel Celeron Dual Core N3060",
+   "jumlah": 6,
+   "level": 1
+  },
+  {
+   "nama": "Intel Celeron Dual Core- N4020",
+   "jumlah": 6,
+   "level": 1
+  },
+  {
+   "nama": "Intel Celeron Dual-Core N4500",
+   "jumlah": 6,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i5",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 11320H",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-10500H",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-12450HX",
+   "jumlah": 6,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-8257U",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 14650HX",
+   "jumlah": 6,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7 14700HX",
+   "jumlah": 6,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 7 165U",
+   "jumlah": 6,
+   "level": 3
+  },
+  {
+   "nama": "Intel Pentium Dual Core 4417U",
+   "jumlah": 6,
+   "level": 1
+  },
+  {
+   "nama": "Intel Pentium Gold 7505",
+   "jumlah": 6,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core E2-9000",
+   "jumlah": 5,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core E2-9000E",
+   "jumlah": 5,
+   "level": 1
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 7735U",
+   "jumlah": 5,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 7840U",
+   "jumlah": 5,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 4900HS",
+   "jumlah": 5,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa-Core Ryzen 7 7730U",
+   "jumlah": 5,
+   "level": 3
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 3 4300U",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 5 2500U",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core 3 100U",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i3-4005U",
+   "jumlah": 5,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3-4010U",
+   "jumlah": 5,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3-7130U",
+   "jumlah": 5,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i5-1230U",
+   "jumlah": 5,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-4210U",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 11800H",
+   "jumlah": 5,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7 8550U",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-1185G7",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-1250U",
+   "jumlah": 5,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-6700HQ",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i9-13950HX",
+   "jumlah": 5,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-9880H",
+   "jumlah": 5,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 5 225H",
+   "jumlah": 5,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 9 285H",
+   "jumlah": 5,
+   "level": 3
+  },
+  {
+   "nama": "Intel Pentium Quad-Core N3700",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "Qualcomm Snapdragon X Elite X1E-78-100",
+   "jumlah": 5,
+   "level": 3
+  },
+  {
+   "nama": "Amd Dual Core Ryzen 3-3200U",
+   "jumlah": 4,
+   "level": 1
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 6600H",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 7640HS",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexadeca-Core Ryzen 9 7945HX",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 5825U",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7-4800H",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7-5800HS",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen AI 7 350",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa-Core Ryzen 7 7735HS",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa-Core Ryzen 7 8840HS",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 3-5425U",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 7 3700U",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad-Core Ryzen 3 7320U",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 3 5300U",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 5 5500H",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 5 5625U",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 9 7940HS",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Intel Celeron Dual Core- N4500",
+   "jumlah": 4,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core 5 210H",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3",
+   "jumlah": 4,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3-1035G1",
+   "jumlah": 4,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3-3217U",
+   "jumlah": 4,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3-4030U",
+   "jumlah": 4,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i5-1035G4",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-4510U",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i9-12900HK",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 155U",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 185H",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 5 135U",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Intel Pentium Dual Core 5405U",
+   "jumlah": 4,
+   "level": 1
+  },
+  {
+   "nama": "Qualcomm Snapdragon X Plus X1P-42-100",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Qualcomm Snapdragon X Plus X1P-64-100",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Qualcomm Snapdragon X X1 26 100",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "Amd Athlon 3050U",
+   "jumlah": 3,
+   "level": 1
+  },
+  {
+   "nama": "Amd Deca-Core Ryzen 9 365",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Amd Dodeca Core Ryzen AI 9 HX 370",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Amd Dual Core Athlon-3050U",
+   "jumlah": 3,
+   "level": 1
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 4600HS",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 7535U",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 8645HS",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5-5625U",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa-Core Ryzen 5 5625U",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa-Core Ryzen 5 7535HS",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa-Core Ryzen 5 7535U",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 6800U",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9-5900HS",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa-Core Ryzen 7 5700U",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa-Core Ryzen 7 7735U",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa-Core Ryzen 7 8845HS",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 5 3450U",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 5 5500H",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad-Core E2-7110",
+   "jumlah": 3,
+   "level": 1
+  },
+  {
+   "nama": "Amd Ryzen 3 7330U",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 3 Dual Core -2200U",
+   "jumlah": 3,
+   "level": 1
+  },
+  {
+   "nama": "Amd Ryzen 5 6600H",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 7 5800HS",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 7 7745HX",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 7 8845HS",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 7-6800H",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Apple M1 Pro",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Apple M2 Max",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Intel Celeron Dual Core 3867U",
+   "jumlah": 3,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3 1125G4",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-10200H",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-1035G7",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-1345U",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-13500HX",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-8259U",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-9300HF",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-1280P",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-1365U",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-5500U",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-8650U",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-9850H",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i9-12900HX",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-8950HK",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-9980HK",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core M3-7Y30",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Intel Pentium Quad Core N6000",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "MediaTek",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "MediaTek Kompanio",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Qualcomm Snapdragon X Elite X1E 78 100",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "Qualcomm Snapdragon X Plus X1P 42 100",
+   "jumlah": 3,
+   "level": 1
+  },
+  {
+   "nama": "Amd Athlon Dual Core 3050U",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dodeca Core Ryzen AI 9 HX 375",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Amd Dual Core A6 9225",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A9-9225",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A9-9420e",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core Athlon 300U",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core Athlon 3020e",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core Athlon 3150U",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core Ryzen 3 2200U",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual-Core A9-9420",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 5600HS",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 5650U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 6600U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 7430U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 8540U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5-5600U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa-Core Ryzen 5 7430U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexadeca Core Ryzen 9 7945HX",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 7745HX",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 8840U",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7-5700U",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7-5825U",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 4900H",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 5980HS",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 8945H",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen AI 7 PRO 360",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Amd Quad Core E2-6110",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 3-3250U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 3-5300U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 5 7235HS",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 5-3500U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad-Core A10-9600P",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Amd Quad-Core A12 9720P",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Amd Quad-Core Ryzen 3 5300U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad-Core Ryzen 3 7335U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 5 3500U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 5 5600HS",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 5 Quad Core 3550H",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 9 6900HS​",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "APU Quad Core A12-9720P",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Celeron Dual-Core N4020",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Intel Celeron N5100",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i3 1220P",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3-1135G7",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3-3110M",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i5 10210U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 1035G1",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 11300H",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 1230U",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5 13500HX",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5 i5",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-1005G1",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-1038NG7",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-1115G4",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-1235UG4",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5-7300U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-8279U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-8305G",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 10750H",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 1250U",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7 1365U",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7 i7",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-11600H",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-11850H",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-12800H",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-6500U",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-7300HQ",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-7820HK",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-8500Y",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-9750HF",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i9 12900H",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-11980HK",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-12950HX",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core M5-6Y54",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core Ultra 125U",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 7 165H",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 7 255H",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 7 268V",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 9 288V",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Evo Core i7-12700H",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Intel Pentium Dual Core 4415U",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Intel Pentium Dual Core N5000",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Intel Pentium Silver N5030",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "MediaTek Octa Core MT8183",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Qualcomm Snapdragon X Elite X1E-80-100",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "Acer 16 Predator Neo NH.QLTSI.001 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Aspire 3 15 A315-510P Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Aspire 3 A315-24P Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Aspire 3 A315-24P NX.KDESI.003 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Aspire 3 NX.KDESI.008 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Aspire 5 14 A514-56GM 2023 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Aspire 5 2023 A515-58M Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Aspire 5 A515-56G Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Aspire 5 A515-57 UN.K3JSI.013 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Aspire 5 A515-58M 2023 Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Aspire 5 A515-58M NX.KHFSI.001 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Aspire 5 A515-58M NX.KHFSI.003 Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Aspire 5 A515-58M NX.KHGSI.002 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Aspire 5 A515-58P NX.KHJSI.001 Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Aspire 5 UN.K3JSI.004 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Aspire 7 A715-75G Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Aspire 7 A715-76G NH.QMESI.002 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Aspire Vero AV14-52P NX.KJSSI.002 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Aspire Vero AV14-52P NX.KJTSI.002 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Chromebook CB314-3H NX.K04SI.007 Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Acer Extensa 15 EX215-33 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Extensa EX214-53 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Nitro 5 AN515-46 Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Nitro 5 AN515-47 2023 Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Nitro 5 AN515-47 NH.QL3SI.001 Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer Nitro 5 AN515-47 NH.QL3SI.003 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Nitro 5 AN515-58 UN.QFHSI.002 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer One 11 Z8-284 UN.013SI.014 Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Acer One 14 Business Z2-493 Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Acer One 14 Z2-493 Business Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer One 14 Z8-415 2023 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer One 14 Z8-415UN.599SI.009 Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Acer Predator Helios 16 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Predator Helios 16 NH.QJRSI.003 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Predator Helios 16 PH16-71 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Predator Helios Neo 16 NH.QLTSI.002 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Predator Helios Neo 16 PHN16-71 2023 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Acer Swift Go 14 SFG14-41 NX.KG3SI.003 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer TravelMate P2 TMP214-53 14 Business Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Acer TravelMate TMP214-53 Business Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd APU A8-6410",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd APU Dual Core E2-7015",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd APU Dual-Core A6-9220",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd APU Dual-Core E1-7100",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd APU Octa Core Ryzen 7",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd APU Quad Core A6-7310",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Athlon 7120U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Athlon Dual Core 7120U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Athlon Pro 3045B",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Athlon Silver 7120U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Deca Core Ryzen 9 365",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Dodeca-Core Ryzen 9 7845HX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Dual Core 3020e",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A4-9120",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A4-9120C",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A6",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A6 9220E",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A6-9200",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A6-9210",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A6-9220",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A6-9220C",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A6-9220e",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core A9-9400",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core Athlon 7120U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core Athlon P-3045B",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core Athlon Silver-3050U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core Athon 3050U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core E1-7010",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual Core Ryzen 3 3300U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual-Core A6-9220",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual-Core E1-6015",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual-Core E2-9000e",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Dual-Core Ryzen 3 3250U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 -5625U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 4650U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 5900HX",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 8640HS",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5 8640U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 5-4600H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 7 4600HS",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 7 4700U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa Core Ryzen 7-5800H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa-Core Ryzen 5 5500U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa-Core Ryzen 5 7640HS",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa-Core Ryzen 5 8540U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa-Core Ryzen 5 8645HS",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Hexa-Core Ryzen 5 Pro 8540U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 -7730U",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 3750H",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 4800U",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 5900HX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 6850H",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 6850U",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 8840HS",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 7 Pro 4750U",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 5900H",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 5980HX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa Core Ryzen 9 6800HS",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa-Core Ryzen 7 7840HS",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa-Core Ryzen 7 Pro 8840U",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octa-Core Ryzen 9 8945HS",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Octo Core Ryzen 7 4800H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core A10 9600P",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core A10-4655M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core A10-9600P",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core A12-9720P",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core A4",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core A4-5000",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core A4-9225",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core A6-7310",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core A8-6410",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core E2-7015",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core E2-7110",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core E2-9000",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core FX-9830P",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 3 3250U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 3-3350U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 5 7520C",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 7 3500U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 7 4800H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 7- 4800H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 7-3700U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad Core Ryzen 7-3750H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Quad-Core A10-8700P",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Quad-Core A6-7310",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Quad-Core A8-7410M",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Quad-Core Ryzen 3 7330U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 3 Quad Core -2300U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 3-3250U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Amd Ryzen 5 8640HS",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 7 5800U",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 7 5825U",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 7 6800HS",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 7 7735U",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 7 7840H",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 7 7840U",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 7 8840HS",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 7 Quad Core 2700U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 7-4800H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 7-4800HS",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Amd Ryzen 7-5800H",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 7-5800HS",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 9 5900HX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 9 7845HX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Amd Ryzen 9-5900HX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "AMDAMD Dual Core Ryzen 3 3250U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Apple M1 Max",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Apple M2 Apple M2 Chip",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Apple M3 Chip",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "APU AMD Dual Core A9-9420",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "APU Dual Core A9 9400",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Asus Chromebook 14 CX1400CKA-EK0266 Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Asus Chromebook CX1400CKA-EK0335 Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Asus Chromebook CX1400FKA-EC0168 Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Asus Chromebook CX1500CKA-EJ0275 Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Asus CX1101CMA-GJ0004 Chromebook",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Asus ROG Flow Z13 2023 GZ301VV-MU014WS Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus ROG Strix G16 2023 G614JU-N3200WS Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus ROG Strix G16 2023 G614JV-N4141WS Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus ROG Strix SCAR 16 2023 G634JZ-N4062WS Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus ROG Strix SCAR 16 2023 G634JZ-NM057WS Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus ROG Zephyrus G14 2023 GA402XV-N2034WS Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus ROG Zephyrus G14 2023 GA402XZ-N2020WS Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus ROG Zephyrus G15 2022 GA503RW-LN067WS Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus ROG Zephyrus M16 2023 GU604VZ-NM050WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus TUF A15 FA577RM-HQ032WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus TUF Gaming A15 2023 FA577XU-LP041WS Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus TUF Gaming A15 2023 FA577XV-HQ036WS Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus TUF Gaming A17 FA777XU-HX026WS Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus TUF Gaming F15 2023 FX507VU-LP091WS Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus VivoBook 14 2022 X1402ZA-MW511WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus VivoBook 14 2023 X1404VA-NK321WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus VivoBook 14 2023 X1404VA-NK522WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus VivoBook 14 2023 X1404VA-NK541WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 14 OLED 2023 M1405YA-KM541WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus VivoBook 14 X1400EA-EK322WS Notebook",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Asus Vivobook 14X 2023 K3405VF-LY541WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 14X OLED 2023 K3405VFB-KM541WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 15 2023 X1504VA-NJ321WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook 15 2023 X1504VA-NJ324WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook 15 2023 X1504VA-NJ523WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 15 OLED 2023 M1505YA-LK541WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook 15 X1502ZA-EJ531WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 15 X1502ZA-EJ542WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 15 X1502ZA-EJ953WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus VivoBook 15 X515EA-EJ342WS Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Asus VivoBook 15 X515EA-EJ522WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook 15 X515EA-EJ542WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus VivoBook 15 X515MA-BR024WS Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Asus Vivobook 15X 2023 K3504VAB-NJ541WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 15X OLED 2023 K3504VA-LK542WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 15X OLED 2023 K3504VA-LK552WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 15X OLED M3504YA-LK541WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook 16 2023 M1605YA-MB541WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook 16 2023 M1605YA-MB551WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook 16 2023 M1605YA-MB741WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 16 2023 X1605VA-MB541WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 16 2023 X1605VAB-MB544WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 16X 2023 K3605ZC-MB541WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 16X 2023 K3605ZF-MBN544WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook 16X 2023 K3605ZV-MBN741WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook Flip 14 2023 TN3402YAB-LZ522WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook Flip 14 2023 TP3402VAB-LZ542WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook Go 14 2023 E1404FA-NK322WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook Go 14 2023 E1404FA-NK522WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook Go 14 2023 E1404FA-NK542WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook Go 14 E1404GA-NK322WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook Go 15 2023 E1504GA-NJ322WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook Go 15 E510MA-EJ011WS Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Asus Vivobook Go 15 OLED 2023 E1504FA-LK541WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook Go 15 OLED 2023 E1504FA-LK545WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook Go 15 OLED 2023 E1504GA-LK322WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook Pro 15 M6500QC-HN542WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Vivobook Pro 15 M6500QC-HN742WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook Pro 15 OLED K6502VU-MA951WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook Pro 15 OLED M3500QC-L1712WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook S14 Flip 2022 TN3402QA-LZ741WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook S15 2022 K3502ZA-KJ542WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook S15 OLED 2023 K5504VA-LK542WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook S15 OLED 2023 S5504VA-MA543WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook S15 OLED 2023 S5504VA-MA554WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook S15 OLED 2023 S5504VA-MA741WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook S15 OLED K3502ZA-L501WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Vivobook S15 OLED K3502ZA-L701WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Zenbook 14 2023 UM3402YA-KP541WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Zenbook 14 Flip OLED 2023 UP3404VA-KN542WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Zenbook 14 Flip OLED 2023 UP3404VA-KN742WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Zenbook 14 Flip OLED 2023 UP3404VA-KN753WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Zenbook 14 OLED 2023 UM3402YA-KM551WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Zenbook 14 OLED 2023 UX3402VA-KM541WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Zenbook 14 OLED 2023 UX3402VA-KN741WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Zenbook 14X OLED 2023 M5401QA-KM541WS Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Asus Zenbook 14X OLED 2023 UM5401QA-KM751WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Zenbook Flip 14 OLED UP5401ZA-KU541WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Asus Zenbook S13 OLED 2023 UX5304VA-NQ542WS Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell 5530 G15 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell Alienware M18 R1 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell Alienware x14 R2 2023 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell Alienware x15 R2 D569947WIN9 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell Alienware X16 R1 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell G15-5520 2023 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell G15-5530 GN553064GRM002ORB1 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell G15-5530 GN5530D83M6002ORB1 Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell Inspiron 3501 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Dell Inspiron 3520 15 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell Inspiron 3525 D560771WIN9S Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Dell Inspiron 5330 2023 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell Inspiron 7420 2in1 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell Latitude 7440 14 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell Vostro 15 3510 2023 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Dell Vostro 15 3510 Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Dell Vostro 3420 D552317WIN9B Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell Vostro 3525 D560926WIN9B Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Dell Vostro 5620 M552319WIN9S Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Dell XPS 9315 D560076WIN9S Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "eration Intel Core L3…",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Fujitsu FMV MH 4ZR1K10326 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Fujitsu UH-X 4ZR1L73352 2-in-1 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Fujitsu UH-X 4ZR1M37246 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HiSilicon Kirin 9006C 9006C 9006C",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Honor MagicBook 15 BMH-WFQ9HN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP 14-ep0068TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP 14s-fq1092au Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP 15-fc0025AU Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP 15-fd0011TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP 15-fd0012TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP 15-fd0018TU Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP 15-fd0021TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP 15-fd0024TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP 15-hr0000TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP 15-hr0001TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP 15s-eq1580AU Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "HP 15s-fq2673TU Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "HP 15s-fq2738TU Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "HP 15s-fq3071TU Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "HP 15s-fr4000TU Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP 15s-fy5002TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP 15s-fy5003TU Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP 2023 ZBook Firefly 16 G9 WUXGA Workstation Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP 240 G9 8J0S5PA Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP 247 G8 67U77PA Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "HP 247 G8 796Z3PA Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "HP 247 G8 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP 250 G8 7M6L7PA Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "HP 250 G9 95X38PA Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP 250 G9 95X40PA Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP 255 G8 6X4B2PA Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "HP 255 G8 7J035AA Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP 255 G8 Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "HP 255 G9 7B1L8PA Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP Chromebook 15a-na0008TU Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "HP Chromebook 15a-na0012TU Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "HP Chromebook x360 13b-ca0006MU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Envy 15-fe0030TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Envy x360 15-fh0019AU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Omen 16-k0789TX Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Omen 16-u0024TX Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Omen 16-wd0990TX Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Omen 16-xf0043AX Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Omen 16-xf0060AX Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Omen 17-ck2008AX Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Pavilion 14-dv1043TU Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP Pavilion 14-dv2014TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Pavilion 15-eg2009TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Pavilion 15-eg2017TU Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP Pavilion 15-EG2119TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Pavilion 15s-fq5013nia Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP ProBook 440 G8 5D6U3PA Notebook PC",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP ProBook 440 G9 6J8T1PA Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP ProBook 445 G8 7K2J8PA Business Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP ProBook 445 G8 Business Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Spectre x360 14-ef0075TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Spectre x360 16-f2002TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Spectre x360 2023 13.5-ef2033TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Spectre x360 2023 13.5-ef2034TU Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Victus 15-fa0092TX Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Victus 15-fb0121AX Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP Victus 15-fb0136AX Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP Victus 15-fb1017AX Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP Victus 16-d0311TX Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP Victus 16-d0333TX Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "HP ZBook Firefly 16 G9 2023 Workstation Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP Zbook Power G4-A Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "HP ZBook Studio G9 16 WUXGA Workstation Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Infinix INBook Y1 Plus Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Atom Quad Core X5-Z8350",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Atom Quad Core X5-Z8550",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Atom Quad Core Z8350",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Celeron Dual Core",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Celeron Dual Core-N4020",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Celeron Dual N4500",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Celeron Dual-Core N3060",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Celeron N100",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Celeron N4120",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Celeron Processor N5100",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Celeron Quad Core N3160",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Celeron Quad Core N3450",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Celeron Quad Core N5100",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Celeron Quad Core- N5100",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Celeron-N3060",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core 7 240H",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i3 1005G1",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3 10110U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3 10th Gen",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3 7020U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3- 7100U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3-1110G4",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core I3-1115G4 processor",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3-5020U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i3-7200U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Core i5 -1135G7",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 10210Y",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 1035G4",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 12450HX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i5 8250U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 8265U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5 L16G7",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-10510U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-1135G4",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-11370H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-1145G7",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-11600",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-14450HX",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-2450M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-3317U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-5250U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-6198DU",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-7Y57",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-8365U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-8550U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i5-L16G7",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 10510U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 1195G7",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7 1260P",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7 12650HX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7- 7700HQ",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-10510Y",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-11375H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-11390H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-1160G7",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-11700H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-11800Hi",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-1255UG4",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i7-12800HX",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-1370P vPro",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-4700MQ",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-4710HQ",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-4720HQ",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-4770HQ",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-6560U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-6820HQ",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-7Y75",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-8665U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-8705G",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-8850H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i7-9980HK",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Core i9 12900HX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9 13900HK",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9 13950HX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9 i9",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-10885H",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-11950H",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-13900HK",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core i9-13980H",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core m3-6Y30",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core M3-7Y32",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core M3-8100Y",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 5 134U",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 9 275HX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Core Ultra 9 285HX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel EVO Core i5-1240P",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel EVO Core i5-12500H",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel Evo Core i9-12900H",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Intel i3-1115G4",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel i5-11320H",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Lake Core i5-1135G7",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel N100",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel N4500",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Pentium Dual Core 6405U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Pentium Gold Dual Core 4417U",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Pentium N100",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Pentium Quad Core N3530",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Pentium Quad Core N3540",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Pentium Quad Core Silver N5030",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Pentium Quad Core Silver- N5030",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Pentium Quad-Core N4200",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Pentium Silver Quad Core N5030",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Pentium Silver-N6000",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Quad Core Pentium Silver N6000",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Quad Core Pentium Silver-N6000",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Xenon Hexa Core E-2186M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Jio JioBook NB1112MM BLU 2023 Netbook Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo E41-55 82FJ00A0IH Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Lenovo IdeaPad 3 15IAU7 82RK00LWIN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo IdeaPad 3 15ITL05 81X800N2IN Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Lenovo IdeaPad 3 15ITL6 82H803DNIN Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Lenovo IdeaPad 3 82H803HRIN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad 5 15ITL05 82FG01UUIN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad D330 82H0001YIN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Flex 5 82R9008FIN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Flex 5 82R900D9IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo IdeaPad Flex 5 82XX007KIN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Flex 5 82Y00053IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo Ideapad Gaming 3 15ACH6 82K20145IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo IdeaPad Gaming 3 15ACH6 82K2022XIN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo IdeaPad Gaming 3 15ACH6 82K2025JIN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Gaming 3 15IAH7 82S9014KIN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo IdeaPad Gaming 3 15IHU6 82K101R3IN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Gaming 3 15IHU6 82K101R9IN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Gaming 3 82K10198IN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Gaming 3 82K101PCIN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Gaming 3 82K201ULIN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Gaming 3 82K2025LIN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Gaming 3 82SB00V4IN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Pro 5 83AQ005SIN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo IdeaPad Slim 3 82H803LKIN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Slim 5 82FG01B3IN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo Ideapad Slim 5 82XE004QIN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo IdeaPad Slim 5i 82XD0040IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo Legion 5 82JU00SYIN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo Legion Pro 5 16IRX8 82WK00MWIN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo Legion Pro 7 82WQ007UIN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo Legion Slim 7 16IRH8 82Y3007QIN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo S14 Gen 3 82TW001DIH Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo ThinkBook 14 20VDA0V1IH Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Lenovo ThinkBook 14 21DH00C1IH Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo Thinkbook 15 21DJA049IH Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo Thinkbook 15 21DJA0D9IH Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo ThinkBook 15 G3 21A4A08WIH Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo ThinkBook 15 G3 ACL 21A4A08UIH Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo Thinkpad E14 20TA00J2IG Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo Thinkpad E14 21E3S06300 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo Thinkpad E14 G4 21E3006UIG Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo ThinkPad E14 Gen 4 21E3S06D00 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo ThinkPad E14 Gen 4 21E3S06Q00 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo Thinkpad E15 21E6S05A00 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo Thinkpad E15 21E6S05B00 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo Thinkpad E15 21E6S05G00 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo Thinkpad E15 21E6S0W700 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo Thinkpad L14 Gen 2 20X1S10V00 Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Lenovo ThinkPad P14s 21AKS02800 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo Thinkpad P16s 21BTS02000 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo V14 82KAA04QIH Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo V14 82KAA08BIH Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Lenovo V14-IGL 82C40185PB Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Lenovo V15 82QYA00MIN Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Lenovo V15 G2 82KDA022IH Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo V15 G3 82TTA01EIN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Lenovo V15 G3 IAP 82TTA08AIN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Lenovo Yoga 6 82WV0058IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "LG Gram 16T90Q-G.AH75A2 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "LG Gram Style 14 14Z90RS-G.CH74A2 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "LG UltraPC 16 16U70R-G.AH56A2 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "MediaTek Kompanio 1200",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Mediatek MT8788",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MediaTek Octa Core P60T",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Microsoft SQ1 SQ1 SQ1",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "MSI Bravo 15 B5ED-035IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Bravo 15 C7UCXK-094IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "MSI Bravo 15 C7UCXK-095IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "MSI Creator M16 A12UD-633IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Creator Pro M16 B13VI-1273IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Creator Pro M16 B13VJ-1272IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Cyborg 15 A12UCX-264IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI GF63 Thin 11UC-1294IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI GF63 Thin 11UC-1295IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "MSI GF63 Thin 11UC-1297IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "MSI Katana 15 B12UDXK-1005IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Katana 15 B12UDXK-1006IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Katana 15 B12UDXK-1017IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Katana 15 B12UDXK-1019IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Katana 15 B13UDXK-1482IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Katana 15 B13VFK-296IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Katana 17 B12VFK-668IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Modern 14 C13M-435IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Modern 14 C13M-436IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Modern 14 C13M-437IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Modern 15 B13M-289IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Modern 15 B7M-071IN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "MSI Modern 15 B7M-072IN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "MSI Prestige 13 Evo A13M-063IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Prestige 14 Evo B12M-472IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Prestige 14 Evo B13M-279IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Raider GE68HX 13VG-026IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Raider GE68HX 13VG-027IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Stealth 14 Studio A13VF-037IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Stealth 16 Studio A13VF-023IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Stealth 16 Studio A13VG-030IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Stealth 17 Studio A13VG-029IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Summit E13 Flip Evo A11MT-213IN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "MSI Summit E13 Flip Evo A11MT-214IN Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "MSI Sword 15 A12UDX-468IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Thin GF63 11UC-1475IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "MSI Thin GF63 11UC-1494IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Thin GF63 11UCX-1471IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "MSI Thin GF63 12UC-846IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Thin GF63 12UCX-265IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Thin GF63 12UCX-269IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Thin GF63 12VE-070IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Thin GF63 12VE-071IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Thin GF63 12VE-267IN Gaming Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "MSI Thin GF63 12VF-268IN Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Qualcomm Snapdragon 7c",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Qualcomm Snapdragon Octa Core 835",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Qualcomm Snapdragon X Elite",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Qualcomm Snapdragon X Plus",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Qualcomm X Elite Elite",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Realme Book Prime CloudPro002 Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Realme Book Slim Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Samsung Galaxy Book2 Pro 15 Laptop",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "Ultimus Lite NU14U4INC44BN-CS Laptop",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Wings Nuvobook Pro Laptop",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Zebronics ZEB-NBC 2S 2023 Laptop",
+   "jumlah": 1,
+   "level": 2
+  }
+ ],
+ "gpu": [
+  {
+   "nama": "Intel UHD",
+   "jumlah": 1057,
+   "level": 1
+  },
+  {
+   "nama": "Intel Iris Xe",
+   "jumlah": 949,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon",
+   "jumlah": 571,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3050",
+   "jumlah": 412,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 1650",
+   "jumlah": 254,
+   "level": 2
+  },
+  {
+   "nama": "Intel UHD 620",
+   "jumlah": 246,
+   "level": 1
+  },
+  {
+   "nama": "Intel Integrated",
+   "jumlah": 215,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 4050",
+   "jumlah": 199,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 4060",
+   "jumlah": 191,
+   "level": 3
+  },
+  {
+   "nama": "Intel Arc",
+   "jumlah": 180,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 2050",
+   "jumlah": 179,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GEFORCE RTX 3060",
+   "jumlah": 155,
+   "level": 3
+  },
+  {
+   "nama": "Intel HD 620",
+   "jumlah": 135,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 4070",
+   "jumlah": 93,
+   "level": 3
+  },
+  {
+   "nama": "Intel Integrated UHD",
+   "jumlah": 85,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 1650 Ti",
+   "jumlah": 84,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Vega 8",
+   "jumlah": 82,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3050 Ti",
+   "jumlah": 80,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 1050",
+   "jumlah": 74,
+   "level": 2
+  },
+  {
+   "nama": "Intel Integrated Iris Xe",
+   "jumlah": 69,
+   "level": 2
+  },
+  {
+   "nama": "Intel",
+   "jumlah": 55,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA GeForce MX250",
+   "jumlah": 54,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce MX150",
+   "jumlah": 52,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce RTX 2060",
+   "jumlah": 52,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon AMD",
+   "jumlah": 47,
+   "level": 2
+  },
+  {
+   "nama": "Intel HD 520",
+   "jumlah": 47,
+   "level": 1
+  },
+  {
+   "nama": "Intel UHD 600",
+   "jumlah": 44,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 1660 Ti",
+   "jumlah": 42,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 4080",
+   "jumlah": 42,
+   "level": 3
+  },
+  {
+   "nama": "Intel HD",
+   "jumlah": 41,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3070",
+   "jumlah": 40,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce MX130",
+   "jumlah": 39,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon R4",
+   "jumlah": 36,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce MX450",
+   "jumlah": 36,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3070 Ti",
+   "jumlah": 34,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 1050Ti",
+   "jumlah": 33,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 4090",
+   "jumlah": 33,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 1060",
+   "jumlah": 31,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA Geforce MX110",
+   "jumlah": 31,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon R5",
+   "jumlah": 30,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce 940MX",
+   "jumlah": 27,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce MX330",
+   "jumlah": 27,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon R2",
+   "jumlah": 24,
+   "level": 2
+  },
+  {
+   "nama": "Apple Integrated",
+   "jumlah": 24,
+   "level": 2
+  },
+  {
+   "nama": "Intel Iris Plus",
+   "jumlah": 24,
+   "level": 2
+  },
+  {
+   "nama": "Intel Iris X",
+   "jumlah": 24,
+   "level": 2
+  },
+  {
+   "nama": "Intel UHD 605",
+   "jumlah": 23,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA GeForce MX350",
+   "jumlah": 22,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce RTX 2070",
+   "jumlah": 22,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3080",
+   "jumlah": 22,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon Vega 3",
+   "jumlah": 21,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon 610M",
+   "jumlah": 20,
+   "level": 2
+  },
+  {
+   "nama": "AMD Integrated",
+   "jumlah": 19,
+   "level": 1
+  },
+  {
+   "nama": "Integrated Intel iris Xe",
+   "jumlah": 19,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 6500M",
+   "jumlah": 18,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA RTX A500",
+   "jumlah": 18,
+   "level": 2
+  },
+  {
+   "nama": "Intel HD 500",
+   "jumlah": 17,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA Geforce MX230",
+   "jumlah": 17,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3080 Ti",
+   "jumlah": 17,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon 520",
+   "jumlah": 16,
+   "level": 2
+  },
+  {
+   "nama": "Intel HD 4400",
+   "jumlah": 16,
+   "level": 1
+  },
+  {
+   "nama": "Intel HD 5500",
+   "jumlah": 16,
+   "level": 1
+  },
+  {
+   "nama": "Qualcomm Adreno GPU",
+   "jumlah": 16,
+   "level": 1
+  },
+  {
+   "nama": "AMD Radeon 680M",
+   "jumlah": 14,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 2080",
+   "jumlah": 14,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon R3",
+   "jumlah": 13,
+   "level": 2
+  },
+  {
+   "nama": "Integrated Intel UHD",
+   "jumlah": 13,
+   "level": 1
+  },
+  {
+   "nama": "Intel HD 615",
+   "jumlah": 13,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA GeForce MX550",
+   "jumlah": 13,
+   "level": 2
+  },
+  {
+   "nama": "Intel UHD 617",
+   "jumlah": 12,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA GeForce GT 940MX",
+   "jumlah": 12,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 1650 Max Q",
+   "jumlah": 12,
+   "level": 2
+  },
+  {
+   "nama": "Intel Arc 140V",
+   "jumlah": 11,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3050A",
+   "jumlah": 11,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA RTX A1000",
+   "jumlah": 11,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon 530",
+   "jumlah": 10,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon R5 M430",
+   "jumlah": 10,
+   "level": 2
+  },
+  {
+   "nama": "Intel HD 610",
+   "jumlah": 10,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 1050 Ti",
+   "jumlah": 10,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 1070",
+   "jumlah": 10,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA RTX 2000 Ada",
+   "jumlah": 10,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon 780M",
+   "jumlah": 9,
+   "level": 2
+  },
+  {
+   "nama": "Apple M2",
+   "jumlah": 9,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce 920MX",
+   "jumlah": 9,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Vega 7",
+   "jumlah": 8,
+   "level": 2
+  },
+  {
+   "nama": "Intel HD 405",
+   "jumlah": 8,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA GeForce MX570",
+   "jumlah": 8,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA RTX 3000 Ada",
+   "jumlah": 8,
+   "level": 3
+  },
+  {
+   "nama": "Qualcomm Adreno",
+   "jumlah": 8,
+   "level": 1
+  },
+  {
+   "nama": "Intel HD 400",
+   "jumlah": 7,
+   "level": 1
+  },
+  {
+   "nama": "Intel Integrated Integrated",
+   "jumlah": 7,
+   "level": 1
+  },
+  {
+   "nama": "Intel Integrated Intel Iris Xe",
+   "jumlah": 7,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 1660Ti",
+   "jumlah": 7,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon 660M",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 5500M",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 6700S",
+   "jumlah": 6,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon Vega 6",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "Intel HD 505",
+   "jumlah": 6,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA GeForce 830M",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 1650Ti",
+   "jumlah": 6,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 2080 Super with Max-Q Design",
+   "jumlah": 6,
+   "level": 3
+  },
+  {
+   "nama": "AMD Integrated SoC",
+   "jumlah": 5,
+   "level": 1
+  },
+  {
+   "nama": "AMD Radeon 890M",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon HD 8670M",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Radeon",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX Vega 10",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX Vega 7",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "Apple M1",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "Integrated Intel",
+   "jumlah": 5,
+   "level": 1
+  },
+  {
+   "nama": "Intel HD 4000",
+   "jumlah": 5,
+   "level": 1
+  },
+  {
+   "nama": "Intel Integrated ARC",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "Intel Integrated Intel UHD",
+   "jumlah": 5,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA GeForce 920M",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "Nvidia GeForce 930M",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce 940M",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GT 740M",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 1650 Ti Max-Q",
+   "jumlah": 5,
+   "level": 2
+  },
+  {
+   "nama": "10-Core GPU",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon 535",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon R5 M330",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 5600M",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 6600M",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon RX6550M",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Vega",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Apple 18-core GPU",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Intel Arc 130V",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Intel Arc A370M",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Intel Iris",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Intel Iris Plus Graphics 645",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Intel UHD Graphics 600",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce 820M",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "Nvidia GeForce GT 820M",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce N16V-GMR1",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce RTX 2060 with Max-Q Design",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA Geforce RTX 2070 Super",
+   "jumlah": 4,
+   "level": 3
+  },
+  {
+   "nama": "‎Intel UHD",
+   "jumlah": 4,
+   "level": 2
+  },
+  {
+   "nama": "AMD",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon 540",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon 880M",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon HD 520",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon R7",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 560X",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 7600S",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon RX Vega 6",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX Vega M GL",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX640",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Apple M2 Pro",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Arm Mali G52 MC2 2EE",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "ARM Mali G72",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Intel HD Graphics 520",
+   "jumlah": 3,
+   "level": 1
+  },
+  {
+   "nama": "Intel Iris Plus Graphics 655",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Intel UHD 615",
+   "jumlah": 3,
+   "level": 1
+  },
+  {
+   "nama": "Intel UMA",
+   "jumlah": 3,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA GeForce 930MX",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Nvidia GeForce GTX 1050T",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 1080",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 2060",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 850M",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 940MX",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 960M",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce MX 450",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 1650",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce RTX 2070 Super with Max-Q Design",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA Geforce RTX 2080 Super",
+   "jumlah": 3,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX A2000",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "Qualcomm Integrated",
+   "jumlah": 3,
+   "level": 1
+  },
+  {
+   "nama": "‎Intel Iris Xe",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "‎NVIDIA GeForce RTX 3050",
+   "jumlah": 3,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon 760M",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon 860M",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Pro 560X",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 6650M",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon RX 6800M",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon RX6500M",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "AMD Vega",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Apple 30-core GPU",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Apple M1 Integrated",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Apple M2 Integrated",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Apple M2 Max",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "ARM Mali-G72",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Integrated AMD Radeon",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Integrated Intel IrisXe",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Arc 140T",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel HD 515",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Intel HD 6000",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Intel Integrated HD",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Intel Integrated Iris",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Integrated UHD 600",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Intel Iris Plus 645",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Iris Plus 655",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Iris Pro",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel Iris Xᵉ",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Intel UHD 610",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "Intel UHD Graphics 620",
+   "jumlah": 2,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 1650 Ti with Max-Q",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 1650 Ti`",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 1660",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 1660Ti Max-Q",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 2050",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 3050",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX1650",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce MX 350",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce P620",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Quadro P1000",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Quadro P620",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Quadro T1200",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Quadro T550",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Nvidia Quadro T600",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Nvidia RTX 3050",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA RTX 3500 Ada",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA RTX 4000 Ada",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA RTX 4050",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA RTX 5000 Ada",
+   "jumlah": 2,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA T550",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "Radeon Pro 555X",
+   "jumlah": 2,
+   "level": 2
+  },
+  {
+   "nama": "10 Core GPU",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "14 Core GPU",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "40 Core GPU",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "8-Core GPU",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Adreno 685",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD R17M-M1-70",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "AMD Radeon 3250U",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon 535DX",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon 610",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon 7",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon 740M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon AMD Radeon RX 6500M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Athlon 3000G",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon HD 530",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon HD 7620G",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon HD 8330",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon HD 8570M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon HD R7 M265",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Integrated",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Pro 450",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Pro 455",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Pro 5500M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Pro WX 3100",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Pro WX 3200",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon R",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon R16M-M1-30",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon R5 M420",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon R7 M260",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon R7 M440",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RTX3050",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 550",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 550X",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 580",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 640",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX 6700M",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon RX 6800S",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "AMD Radeon RX Vega 2",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX Vega 5",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX Vega 8",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX550",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon RX6700M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon UHD",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Radeon Vega 10",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD Raedon",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "AMD RX5500M",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Apple 10 Core GPU",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Apple 40 Core GPU",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Apple 40-core GPU",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Apple 8 Core GPU",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Arm Mali-G72 MP3",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "ATI EXO PRO R5 M330",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "ATI Mobility Radeon HD 6370M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "i",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Integrated Intel UHD Graphics 600",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Integrated UHD Graphics 620",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Arc A530M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel GFX",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Integrated ARC A530M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Integrated Grphics",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Integrated Integrated Intel® UHD",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Integrated Intel",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Integrated Intel HD",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Integrated UHD Graphics 600",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Intel Intel Iris Xe",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Iris Plus 640",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Iris Xe Graphic",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Iris Xe Graphics comes",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Iris Xe Integrated",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel Iris Xe Max",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Intel UHD 630",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Iris Xe",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "MediaTek Integrated",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "MediaTek Integrated Arm Mali",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "NIVIDIA MX350",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "NVIDIA",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce 1060",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce 1650 Ti",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce 840M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce 920A",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce 940 MX",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GT 720M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GT 920",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Nvidia GeForce GT 940",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 1650 Max-Q",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 1650 Ti Max Q",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 1650 Ti with Max-Q Design",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Nvidia GeForce GTX 1660 Ti Max-Q",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 1660 Ti with Max-Q Design",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 3060",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA Geforce GTX 860M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 960",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX 980M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce GTX MX250",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce GTX MX330",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce GTX1650 Max Q",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce MX 150",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce N16S",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA Geforce RTX 2060 with Max-Q",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA Geforce RTX 2070 Max-Q",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA Geforce RTX 2070 Super Max-Q",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 2080 Super Max-Q",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA Geforce RTX 2080 with Max-Q",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA Geforce RTX 3000",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3050 GPU",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3050Ti",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3060 GPU",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3070Ti",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3080Ti",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 3500 Ada",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 5080",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX 5090",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX A1000",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX GTX 1650",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX RTX 3050",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce RTX2050",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geforce RTX3000",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RTX3050Ti",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Nvidia GeForce RTX4080",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce RX 6800S",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA GeForce T500",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GeForce T550",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Geoforce RTX3050",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA GTX 1650",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA MX450",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Quadro MX130",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Quadro RTX5000",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA Quadro T1000",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Quadro T2000",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA Quadro T50",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA RTX 1000 Ada",
+   "jumlah": 1,
+   "level": 3
+  },
+  {
+   "nama": "NVIDIA RTX 3050 Ti",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA RTX 500 Ada",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA RTX NVIDIA T550",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA T1200",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "NVIDIA T600",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Qualcomm Adreno 540",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Qualcoom Integrated Adreno GPU",
+   "jumlah": 1,
+   "level": 1
+  },
+  {
+   "nama": "Radeon Pro 5500M",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Radeon Pro 560X",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "Radeon R5",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "â€ŽAMD Radeon 520",
+   "jumlah": 1,
+   "level": 2
+  },
+  {
+   "nama": "‎NVIDIA Quadro T600",
+   "jumlah": 1,
+   "level": 2
+  }
+ ]
+}
