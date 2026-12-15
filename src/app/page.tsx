@@ -66,6 +66,34 @@ const KELAS = [
 ];
 
 const NAMA_KOMPONEN = ["Prosesor", "RAM", "Penyimpanan SSD", "Kartu Grafis"];
+
+// Kapitalisasi merek di dataset tidak seragam (Hp, Msi, Lg); yang ditampilkan
+// diseragamkan tanpa mengubah nilai filter-nya.
+const MEREK_TAMPIL: Record<string, string> = {
+  Asus: "ASUS",
+  Hp: "HP",
+  Msi: "MSI",
+  Lg: "LG",
+};
+const tampilMerek = (merek: string) => MEREK_TAMPIL[merek] ?? merek;
+
+// Pilihan segmen disimpan sebagai indeks opsi yang diklik, bukan levelnya,
+// karena beberapa opsi berbagi level yang sama (mis. RAM 32 dan 64 GB
+// sama-sama level 2) — menyimpan level membuat sorotan selalu jatuh ke
+// opsi pertama berlevel sama dan nilai sebenarnya hilang.
+const OPSI_RAM = [
+  { label: "4 GB", gb: 4, level: 0 },
+  { label: "8 GB", gb: 8, level: 0 },
+  { label: "16 GB", gb: 16, level: 1 },
+  { label: "32 GB", gb: 32, level: 2 },
+  { label: "64 GB", gb: 64, level: 2 },
+];
+const OPSI_SSD = [
+  { label: "256 GB", gb: 256, level: 0 },
+  { label: "512 GB", gb: 512, level: 1 },
+  { label: "1 TB", gb: 1024, level: 2 },
+  { label: "2 TB", gb: 2048, level: 2 },
+];
 const AKTIVITAS = [
   { label: "Office & dokumen", level: 0 },
   { label: "Browsing & kuliah daring", level: 0 },
@@ -80,12 +108,15 @@ const AKTIVITAS = [
 function estimasiLevel(jenis: Jenis, teks: string): number | null {
   const t = teks.toLowerCase();
   if (jenis === "cpu") {
+    // Nama seri saja ("Intel Core i7") belum cukup: harus ada nomor modelnya,
+    // kalau tidak levelnya tidak bisa diestimasi dengan jujur.
+    if (!/\d{3,}/.test(t)) return null;
     if (/i9|ryzen 9|ultra 9|threadripper|i7|ryzen 7|ultra 7/.test(t)) return 2;
     if (/i5|ryzen 5|ultra 5/.test(t)) return /[0-9]h|hx|hs/.test(t) ? 2 : 1;
     if (/i3|ryzen 3|celeron|pentium|athlon/.test(t)) return 0;
     return null;
   }
-  if (/rtx|gtx|radeon rx|arc a/.test(t)) return 2;
+  if (/(rtx|gtx)\s?\d{3,4}|radeon rx\s?\d{3,4}|arc a\d{3}/.test(t)) return 2;
   if (/iris|radeon 6|radeon 7|vega/.test(t)) return 1;
   if (/uhd|hd graphics|radeon/.test(t)) return 0;
   return null;
@@ -93,12 +124,19 @@ function estimasiLevel(jenis: Jenis, teks: string): number | null {
 
 type Pilihan = { nama: string; manual: boolean };
 
-function levelPilihan(jenis: Jenis, pilihan: Pilihan): number | null {
-  if (pilihan.manual) return estimasiLevel(jenis, pilihan.nama);
-  const cocok = DATA[jenis].find(
-    (d) => d.nama.toLowerCase() === pilihan.nama.trim().toLowerCase()
+function cocokDataset(jenis: Jenis, nama: string) {
+  return DATA[jenis].find(
+    (d) => d.nama.toLowerCase() === nama.trim().toLowerCase()
   );
-  return cocok ? cocok.level - 1 : null;
+}
+
+function levelPilihan(jenis: Jenis, pilihan: Pilihan): number | null {
+  // Ketikan manual yang persis sama dengan nama di dataset memakai level
+  // datasetnya, bukan estimasi pola nama.
+  const cocok = cocokDataset(jenis, pilihan.nama);
+  if (cocok) return cocok.level - 1;
+  if (pilihan.manual) return estimasiLevel(jenis, pilihan.nama);
+  return null;
 }
 
 function ComboBox({
@@ -126,13 +164,15 @@ function ComboBox({
   }, [jenis, filter]);
 
   const level = levelPilihan(jenis, pilihan);
-  const chip = pilihan.manual
-    ? level === null
-      ? "ketik spek lengkap untuk estimasi level"
-      : `estimasi level ${KELAS[level].nama} (manual, di luar dataset)`
-    : level === null
-      ? "pilih dari daftar"
-      : `level ${KELAS[level].nama} · dari dataset`;
+  const diDataset = cocokDataset(jenis, pilihan.nama) !== undefined;
+  const chip =
+    level === null
+      ? pilihan.manual
+        ? "ketik spek lengkap, mis. seri + nomor modelnya"
+        : "pilih dari daftar"
+      : diDataset
+        ? `level ${KELAS[level].nama} · dari dataset`
+        : `estimasi level ${KELAS[level].nama} (manual, di luar dataset)`;
 
   return (
     <div>
@@ -163,6 +203,9 @@ function ComboBox({
             setTerbuka(true);
           }}
           onBlur={() => setTimeout(() => setTerbuka(false), 150)}
+          onKeyDown={(e) => {
+            if (e.key === "Escape") setTerbuka(false);
+          }}
           onChange={(e) => {
             bunyi?.();
             if (pilihan.manual) {
@@ -218,7 +261,9 @@ function ComboBox({
         )}
       </div>
       <span className="mt-2 inline-block border border-dashed border-green-800 px-2.5 py-1 text-[11px] text-green-300">
-        <span className="text-green-500">[ok] </span>
+        <span className={level === null ? "text-yellow-400" : "text-green-500"}>
+          {level === null ? "[!] " : "[ok] "}
+        </span>
         {chip}
       </span>
     </div>
@@ -247,9 +292,9 @@ function Segmen({
           <button
             key={i}
             type="button"
-            onClick={() => setNilai(o.level)}
+            onClick={() => setNilai(i)}
             className={
-              nilai === o.level && opsi.findIndex((x) => x.level === nilai) === i
+              nilai === i
                 ? "min-w-14 flex-1 border border-green-500 bg-green-500 px-1 py-2.5 text-[13px] font-bold text-green-950"
                 : "min-w-14 flex-1 border border-green-800 bg-[#050807] px-1 py-2.5 text-[13px] font-bold text-green-300 transition hover:border-green-400"
             }
@@ -272,7 +317,8 @@ export default function Home() {
     nama: "Intel Iris Xe",
     manual: false,
   });
-  const [ram, setRam] = useState(1);
+  // indeks opsi terpilih: RAM 16 GB dan SSD 512 GB sebagai bawaan
+  const [ram, setRam] = useState(2);
   const [ssd, setSsd] = useState(1);
   const [aktivitas, setAktivitas] = useState<boolean[]>(
     AKTIVITAS.map((a) => a.label === "Coding")
@@ -298,6 +344,7 @@ export default function Home() {
     try {
       audioRef.current ??= new AudioContext();
       const ctx = audioRef.current;
+      if (ctx.state === "suspended") void ctx.resume();
       const osc = ctx.createOscillator();
       const gain = ctx.createGain();
       osc.type = "square";
@@ -353,10 +400,8 @@ export default function Home() {
   }, [kelas, cariContoh, merekFilter]);
 
   const k = KELAS[kelas];
-  const prob = [8, 8, 8];
-  prob[kelas] = 84;
-
   function jalankanA() {
+    if (sedangProses) return;
     const lc = levelPilihan("cpu", cpu);
     const lg = levelPilihan("gpu", gpu);
     if (lc === null || lg === null) {
@@ -366,7 +411,7 @@ export default function Home() {
       return;
     }
     setPeringatan("");
-    const level = [lc, ram, ssd, lg];
+    const level = [lc, OPSI_RAM[ram].level, OPSI_SSD[ssd].level, lg];
     const hasil = Math.min(...level);
     const namaHasil = KELAS[hasil].nama;
     animasiHasil(
@@ -380,6 +425,9 @@ export default function Home() {
       ],
       () => {
         setKelas(hasil);
+        setCariContoh("");
+        setMerekFilter("Semua merek");
+        setTampilContoh(9);
         setPembatas(
           `${NAMA_KOMPONEN[level.indexOf(hasil)]} berada pada level ${namaHasil}, sehingga kelas akhir mengikuti komponen terlemah (weakest link).`
         );
@@ -387,7 +435,7 @@ export default function Home() {
           [
             {
               waktu: new Date().toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" }),
-              ringkas: `${cpu.nama} · RAM ${[8, 16, 32][ram]} GB · SSD ${[256, 512, 1024][ssd]} GB · ${gpu.nama}`,
+              ringkas: `${cpu.nama} · RAM ${OPSI_RAM[ram].label} · SSD ${OPSI_SSD[ssd].label} · ${gpu.nama}`,
               kelas: hasil,
               cpu,
               gpu,
@@ -402,8 +450,13 @@ export default function Home() {
   }
 
   function jalankanB() {
+    if (sedangProses) return;
     const aktif = AKTIVITAS.filter((_, i) => aktivitas[i]);
-    const hasil = aktif.length ? Math.max(...aktif.map((a) => a.level)) : 0;
+    if (aktif.length === 0) {
+      setPeringatan("pilih minimal satu aktivitas dulu.");
+      return;
+    }
+    const hasil = Math.max(...aktif.map((a) => a.level));
     setPeringatan("");
     animasiHasil(
       hasil,
@@ -412,7 +465,12 @@ export default function Home() {
         `> aktivitas terberat: ${aktif.find((a) => a.level === hasil)?.label ?? "-"}`,
         `> kelas kebutuhan: ${KELAS[hasil].nama}`,
       ],
-      () => setKelas(hasil)
+      () => {
+        setKelas(hasil);
+        setCariContoh("");
+        setMerekFilter("Semua merek");
+        setTampilContoh(9);
+      }
     );
   }
 
@@ -422,7 +480,10 @@ export default function Home() {
       const target = e.target as HTMLElement;
       const sedangKetik =
         target.tagName === "INPUT" || target.tagName === "SELECT" || target.tagName === "TEXTAREA";
-      if (e.key === "Enter" && !sedangProses) {
+      // Enter saat mengetik di kolom pencarian atau saat fokus di tombol
+      // tidak menjalankan klasifikasi: yang pertama untuk memilih dari
+      // daftar, yang kedua sudah ditangani klik tombolnya sendiri.
+      if (e.key === "Enter" && !sedangProses && !sedangKetik && target.tagName !== "BUTTON") {
         if (mode === "A") jalankanA();
         else jalankanB();
       } else if (!sedangKetik && e.key === "1") setMode("A");
@@ -496,9 +557,11 @@ export default function Home() {
                   : "min-w-52 flex-1 border border-green-800 bg-[#0a120d] px-4 py-3 text-left text-[13px] font-bold text-green-300 transition hover:-translate-y-0.5 hover:border-green-400"
               }
             >
-              <span className="text-green-800">$ ./</span>
+              <span className={mode === m ? "text-green-400" : "text-green-800"}>$ ./</span>
               {judul}
-              <small className="mt-0.5 block text-[11px] font-normal text-green-900">
+              <small
+                className={`mt-0.5 block text-[11px] font-normal ${mode === m ? "text-green-300" : "text-green-900"}`}
+              >
                 {kecil}
               </small>
             </button>
@@ -524,34 +587,14 @@ export default function Home() {
               <div className="grid gap-5 sm:grid-cols-2">
                 <ComboBox jenis="cpu" label="prosesor" pilihan={cpu} setPilihan={setCpu} bunyi={bunyiKetik} />
                 <ComboBox jenis="gpu" label="gpu" pilihan={gpu} setPilihan={setGpu} bunyi={bunyiKetik} />
-                <Segmen
-                  label="ram"
-                  nilai={ram}
-                  setNilai={setRam}
-                  opsi={[
-                    { label: "4 GB", level: 0 },
-                    { label: "8 GB", level: 0 },
-                    { label: "16 GB", level: 1 },
-                    { label: "32 GB", level: 2 },
-                    { label: "64 GB", level: 2 },
-                  ]}
-                />
-                <Segmen
-                  label="ssd"
-                  nilai={ssd}
-                  setNilai={setSsd}
-                  opsi={[
-                    { label: "256 GB", level: 0 },
-                    { label: "512 GB", level: 1 },
-                    { label: "1 TB", level: 2 },
-                    { label: "2 TB", level: 2 },
-                  ]}
-                />
+                <Segmen label="ram" nilai={ram} setNilai={setRam} opsi={OPSI_RAM} />
+                <Segmen label="ssd" nilai={ssd} setNilai={setSsd} opsi={OPSI_SSD} />
               </div>
               <button
                 type="button"
                 onClick={jalankanA}
-                className="mt-5 w-full border border-green-400 bg-green-500 py-4 text-sm font-extrabold text-green-950 transition hover:-translate-y-px hover:brightness-110"
+                disabled={sedangProses}
+                className="mt-5 w-full border border-green-400 bg-green-500 py-4 text-sm font-extrabold text-green-950 transition hover:-translate-y-px hover:brightness-110 disabled:cursor-wait disabled:opacity-60"
               >
                 $ jalankan klasifikasi
               </button>
@@ -597,7 +640,8 @@ export default function Home() {
               <button
                 type="button"
                 onClick={jalankanB}
-                className="mt-5 w-full border border-green-400 bg-green-500 py-4 text-sm font-extrabold text-green-950 transition hover:-translate-y-px hover:brightness-110"
+                disabled={sedangProses}
+                className="mt-5 w-full border border-green-400 bg-green-500 py-4 text-sm font-extrabold text-green-950 transition hover:-translate-y-px hover:brightness-110 disabled:cursor-wait disabled:opacity-60"
               >
                 $ baca spesifikasi yang sesuai
               </button>
@@ -645,6 +689,18 @@ export default function Home() {
                     const target = [8, 8, 8];
                     target[r.kelas] = 84;
                     setProbTampil(target);
+                    // Pembatas dihitung ulang dari spek entri ini supaya tidak
+                    // menyisakan peringatan dan log dari hasil sebelumnya.
+                    const lc = levelPilihan("cpu", r.cpu);
+                    const lg = levelPilihan("gpu", r.gpu);
+                    if (lc !== null && lg !== null) {
+                      const level = [lc, OPSI_RAM[r.ram].level, OPSI_SSD[r.ssd].level, lg];
+                      setPembatas(
+                        `${NAMA_KOMPONEN[level.indexOf(r.kelas)]} berada pada level ${KELAS[r.kelas].nama}, sehingga kelas akhir mengikuti komponen terlemah (weakest link).`
+                      );
+                    }
+                    setLogProses([]);
+                    setPeringatan("");
                   }}
                   className="flex w-full flex-wrap justify-between gap-2 border border-green-900 px-3 py-2 text-left text-[12px] text-green-300 transition hover:border-green-400 hover:text-green-100"
                 >
@@ -695,12 +751,12 @@ export default function Home() {
               <div className="mt-4 border border-dashed border-yellow-800 p-3.5 text-[12.5px] leading-[1.8] text-yellow-200">
                 [warn] <b>Komponen pembatas:</b> {pembatas}
               </div>
-              {peringatan && (
-                <div className="mt-3 border border-dashed border-red-800 p-3.5 text-[12.5px] leading-[1.8] text-red-300">
-                  [error] {peringatan}
-                </div>
-              )}
             </>
+          )}
+          {peringatan && (
+            <div className="mt-3 border border-dashed border-red-800 p-3.5 text-[12.5px] leading-[1.8] text-red-300">
+              [error] {peringatan}
+            </div>
           )}
 
           <h3 className="mt-6 text-[13px] font-bold text-green-200">
@@ -761,7 +817,7 @@ export default function Home() {
               <option>Semua merek</option>
               {daftarMerek.map(([merek, jumlah]) => (
                 <option key={merek} value={merek}>
-                  {merek} ({jumlah.toLocaleString("id-ID")})
+                  {tampilMerek(merek)} ({jumlah.toLocaleString("id-ID")})
                 </option>
               ))}
             </select>
@@ -771,7 +827,7 @@ export default function Home() {
               {contohTersaring.length.toLocaleString("id-ID")}
             </span>{" "}
             laptop kelas {k.nama}
-            {merekFilter !== "Semua merek" ? ` merek ${merekFilter}` : ""} di
+            {merekFilter !== "Semua merek" ? ` merek ${tampilMerek(merekFilter)}` : ""} di
             dataset · menampilkan{" "}
             {Math.min(tampilContoh, contohTersaring.length).toLocaleString("id-ID")}
             {" "}· urut abjad merek dan nama
@@ -790,7 +846,7 @@ export default function Home() {
                 style={{ animationDelay: `${(i % 9) * 0.05}s` }}
               >
                 <div className="text-[11px] uppercase tracking-[1.5px] text-yellow-400">
-                  {l.merek}
+                  {tampilMerek(l.merek)}
                 </div>
                 <div className="mt-1.5 text-[15px] font-extrabold leading-snug text-green-100">
                   {l.nama}
