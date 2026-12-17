@@ -368,11 +368,12 @@ export default function Home() {
     bip(720 + Math.random() * 120, 0.07, 0.05, "triangle");
   }
 
-  // Semua tombol berbunyi klik, kecuali tombol pengatur suara itu sendiri.
+  // Semua tombol, kolom ketik, dan dropdown berbunyi klik,
+  // kecuali tombol pengatur suara itu sendiri.
   useEffect(() => {
     function tanganiKlik(e: MouseEvent) {
-      const tombol = (e.target as HTMLElement).closest("button");
-      if (!tombol || tombol.dataset.aturSuara) return;
+      const elemen = (e.target as HTMLElement).closest("button, input, select");
+      if (!elemen || (elemen as HTMLElement).dataset.aturSuara) return;
       bunyiKlik();
     }
     document.addEventListener("click", tanganiKlik);
@@ -840,7 +841,10 @@ export default function Home() {
             />
             <select
               value={merekFilter}
-              onChange={(e) => setMerekFilter(e.target.value)}
+              onChange={(e) => {
+                bunyiKlik();
+                setMerekFilter(e.target.value);
+              }}
               className="border border-green-800 bg-[#050807] px-3 py-2.5 text-[13px] text-green-100 focus:border-green-400 focus:outline-none"
             >
               <option>Semua merek</option>
