@@ -338,24 +338,47 @@ export default function Home() {
     { waktu: string; ringkas: string; kelas: number; cpu: Pilihan; gpu: Pilihan; ram: number; ssd: number }[]
   >([]);
   const audioRef = useRef<AudioContext | null>(null);
+  const suaraRef = useRef(suara);
+  suaraRef.current = suara;
 
-  function bunyiKetik() {
-    if (!suara) return;
+  function bip(frekuensi: number, volume: number, durasi: number, tipe: OscillatorType) {
     try {
       audioRef.current ??= new AudioContext();
       const ctx = audioRef.current;
       if (ctx.state === "suspended") void ctx.resume();
       const osc = ctx.createOscillator();
       const gain = ctx.createGain();
-      osc.type = "square";
-      osc.frequency.value = 1400 + Math.random() * 500;
-      gain.gain.setValueAtTime(0.015, ctx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.03);
+      osc.type = tipe;
+      osc.frequency.value = frekuensi;
+      gain.gain.setValueAtTime(volume, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + durasi);
       osc.connect(gain).connect(ctx.destination);
       osc.start();
-      osc.stop(ctx.currentTime + 0.035);
+      osc.stop(ctx.currentTime + durasi + 0.005);
     } catch {}
   }
+
+  function bunyiKetik() {
+    if (!suaraRef.current) return;
+    bip(1400 + Math.random() * 500, 0.06, 0.045, "square");
+  }
+
+  function bunyiKlik() {
+    if (!suaraRef.current) return;
+    bip(720 + Math.random() * 120, 0.07, 0.05, "triangle");
+  }
+
+  // Semua tombol berbunyi klik, kecuali tombol pengatur suara itu sendiri.
+  useEffect(() => {
+    function tanganiKlik(e: MouseEvent) {
+      const tombol = (e.target as HTMLElement).closest("button");
+      if (!tombol || tombol.dataset.aturSuara) return;
+      bunyiKlik();
+    }
+    document.addEventListener("click", tanganiKlik);
+    return () => document.removeEventListener("click", tanganiKlik);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   function animasiHasil(hasil: number, barisLog: string[], selesai: () => void) {
     setSedangProses(true);
@@ -507,10 +530,16 @@ export default function Home() {
           <span className="ml-auto flex items-center gap-2">
             <button
               type="button"
-              onClick={() => setSuara((v) => !v)}
+              data-atur-suara="1"
+              onClick={() => {
+                const nyala = !suara;
+                setSuara(nyala);
+                suaraRef.current = nyala;
+                if (nyala) bunyiKlik();
+              }}
               className="border border-green-800 px-2.5 py-0.5 text-[11px] text-green-300 transition hover:border-green-400"
             >
-              suara ketik: {suara ? "nyala" : "mati"}
+              suara: {suara ? "nyala" : "mati"}
             </button>
             <span className="border border-yellow-800 px-2.5 py-0.5 text-[11px] text-yellow-400">
               demo version
